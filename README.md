@@ -24,3 +24,11 @@ npm run deploy:preview  # Cloudflare Pages project `holographic-memory`, branch 
 ## WARM migration
 
 `functions/_middleware.ts` answers every GET and HEAD page request with a 301 to the matching path under `https://writerslogic.com/warm`, on the legacy domains and on the `*.pages.dev` deployment hosts alike, preserving paths, queries and fragments. API paths and writes continue to their existing handlers, and loopback hosts are left alone for local development. If a static file is ever served without the middleware, `public/_headers` marks it `noindex` and names `https://writerslogic.com/warm/` as canonical. `workers/docs-redirect` redirects the old GitHub Pages documentation hostname while serving the exact immutable `/ns/hms/v1.jsonld` context bytes at their original URI.
+
+## Contributing
+
+[See the contribution guidelines.](CONTRIBUTING.md)
+
+## Security
+
+[Report vulnerabilities through the security policy.](SECURITY.md)
